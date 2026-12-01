@@ -11,6 +11,8 @@
 
 🔗 **Live:** [emil-02.github.io/Web_Amboyy](https://emil-02.github.io/Web_Amboyy/)
 
+![Halaman beranda portofolio dengan latar bintang dan planet](docs/screenshot.png)
+
 </div>
 
 ---
