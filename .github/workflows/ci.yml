@@ -18,3 +18,5 @@ jobs:
           node-version: lts/*
       - name: Syntax-check JavaScript
         run: git ls-files '*.js' | xargs -n1 node --check
+      - name: Run unit tests
+        run: node --test tests/

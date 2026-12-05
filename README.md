@@ -50,6 +50,12 @@ cd Web_Amboyy
 # buka index.html langsung di browser, atau pakai Live Server
 ```
 
+Unit test Worker NOVA (CORS, rate limit, pembersihan pesan, fallback provider) memakai test runner bawaan Node.js 20+ tanpa jaringan:
+
+```bash
+node --test tests/
+```
+
 ## 📁 Struktur
 
 ```
@@ -63,6 +69,7 @@ Web_Amboyy/
 ├── js/ai-chat.js     # Widget NOVA + jawaban cadangan lokal
 ├── firestore.rules   # Security Rules papan peringkat (wajib di-deploy)
 ├── worker/           # Backend NOVA (Cloudflare Worker)
+├── tests/            # Unit test Worker (node --test)
 └── img/              # Aset gambar (WebP)
 ```
 
